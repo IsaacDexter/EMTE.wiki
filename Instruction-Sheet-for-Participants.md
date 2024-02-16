@@ -1,11 +1,11 @@
 # Instruction Sheet for Participants
 
-Project Reference Number:
-21015349
-Title of Study:
-Exploring the Usability of Non-Euclidean Authoring Tools
-Researcher:
-Isaac Dexter
+> Project Reference Number:
+> 21015349
+> Title of Study:
+> Exploring the Usability of Non-Euclidean Authoring Tools
+> Researcher:
+> Isaac Dexter
 
 You will have the chance to use a prototype toolset for creating non-Euclidean spaces. This toolset has some similarities to contemporary engines. If you are familiar with game engine controls, using this software should come very naturally to you.
 
@@ -19,15 +19,21 @@ The main portion the screen is the viewport. It represents the view of a first-p
 
 #### Keyboard Controls
 > W:	Move camera forward
+
 > S:	Move camera backward
+
 > A:	Move camera left
+
 > D:	Move camera right
+
 > Z:	Move camera up
+
 > X:	Move camera down
 
 #### Mouse Controls
-> Left Click + Mouse Movement	Turn camera
-> Right Click	Select object
+> Left Click + Mouse Movement:	Turn camera
+
+> Right Click:	Select object
 
 _Note that selecting objects with right click is inconsistent. It is advised to rely on the scene graph for selecting objects._
 
@@ -80,9 +86,11 @@ _This will not set the other portal’s other portal to be this portal. To conne
 _Setting a portal’s other portal to be itself will disable the portal._
 
 ## Additional Controls
-> Numpad 1-3	Load Scene 1-3
-> F11/Alt + Enter	Enable Fullscreen
-> Escape	Quit
+> Numpad 1-3:	Load Scene 1-3
+
+> F11/Alt + Enter:	Enable Fullscreen
+
+> Escape:	Quit
 
 
 _Note that full screen can cause some visual artefacts with the portals. If these persist, try switching back from full screen._
